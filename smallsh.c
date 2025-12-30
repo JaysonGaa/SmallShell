@@ -36,7 +36,7 @@ int globalStatus = 0;   // Gloabal variable to store status of last foreground p
 int backgroundStatus = 0;     // Global variable to store status of last background process
 
 
-// Function to flush the input, output, and error streams
+// Function to flush the input, output, and error stream
 void flushStreams() {
     fflush(stdin);  // Flush the input stream
     fflush(stdout); // Flush the output stream

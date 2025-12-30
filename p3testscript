@@ -71,7 +71,7 @@ sleep 1 &
 sleep 1
 echo
 echo
-echo --------------------
+echo ---------------------
 echo pwd
 pwd
 echo
